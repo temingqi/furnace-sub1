@@ -1,0 +1,43 @@
+{
+  "run_id": "a4fd3ef004bb48daa9a480110adce307",
+  "model_id": "axial_particle_evolution",
+  "version": "0.1.0",
+  "inputs": {
+    "initial_temperature_k": 850.0,
+    "initial_downward_velocity_m_s": 6.2,
+    "initial_conversion": 0.0,
+    "initial_fes_mass_fraction": 0.5,
+    "density_kg_m3": 4200.0,
+    "heat_capacity_j_kg_k": 900.0,
+    "emissivity": 0.75,
+    "convection_w_m2_k": 1250.0,
+    "gas_density_kg_m3": 0.26,
+    "gas_viscosity_pa_s": 5e-05,
+    "total_pressure_pa": 101325.0,
+    "max_step_s": 0.02,
+    "max_time_s": 10.0,
+    "shaft_height_m": 7.9,
+    "particle_diameter_m": 5.9999999999999995e-05
+  },
+  "results": {
+    "exit_fes_conversion": 0.6383444661333484,
+    "exit_particle_temperature_k": 1378.3306612232398,
+    "residence_time_s": 1.42611476398725
+  },
+  "artifacts": {
+    "trajectory_csv": "particle_trajectory.csv"
+  },
+  "required_models": {
+    "fes_oxidation": "0.1.0"
+  },
+  "model_assets": {
+    "axial_particle_evolution": {
+      "code": "src/furnace_sub1/evolution.py",
+      "gas_profile": "assets/demonstration_gas_profile.csv"
+    },
+    "fes_oxidation": {
+      "configuration": "assets/fes_oxidation.yaml",
+      "code": "src/furnace_sub1/mechanism.py"
+    }
+  }
+}

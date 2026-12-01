@@ -1,0 +1,13 @@
+concentrate_id,oxygen_volume_fraction,apparent_flame_temperature_k,reported_estimation_error_percent
+A,0.30,1655,7.9
+A,0.45,1762,2.6
+A,0.60,1902,3.0
+A,0.80,2045,3.8
+B,0.30,1732,4.3
+B,0.45,1761,2.2
+B,0.60,2090,3.8
+B,0.80,1833,1.9
+C,0.30,1754,1.9
+C,0.45,1892,0.8
+C,0.60,1902,2.4
+C,0.80,1850,1.9

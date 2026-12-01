@@ -1,0 +1,530 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "kind": "model",
+      "label": "反应塔几何与边界网格",
+      "version": "0.1.0",
+      "model_id": "flash_reaction_shaft_geometry",
+      "id": "model:flash_reaction_shaft_geometry"
+    },
+    {
+      "kind": "furnace",
+      "label": "铜精矿闪速炉",
+      "id": "furnace:铜精矿闪速炉"
+    },
+    {
+      "kind": "quantity",
+      "label": "塔体直径",
+      "unit": "m",
+      "key": "shaft_diameter_m",
+      "id": "quantity:shaft_diameter_m"
+    },
+    {
+      "kind": "quantity",
+      "label": "反应塔高度",
+      "unit": "m",
+      "key": "shaft_height_m",
+      "id": "quantity:shaft_height_m"
+    },
+    {
+      "kind": "quantity",
+      "label": "网格节点数",
+      "unit": "1",
+      "key": "node_count",
+      "id": "quantity:node_count"
+    },
+    {
+      "kind": "quantity",
+      "label": "最低单元质量",
+      "unit": "1",
+      "key": "min_cell_quality",
+      "id": "quantity:min_cell_quality"
+    },
+    {
+      "kind": "quantity",
+      "label": "物理分组及单元统计",
+      "unit": null,
+      "key": "groups",
+      "id": "quantity:groups"
+    },
+    {
+      "kind": "publication",
+      "label": "郭天宇等（2025）",
+      "url": "https://enfijournals.enfi.com.cn/yssben/article/pdf/20250410",
+      "id": "paper:https://enfijournals.enfi.com.cn/yssben/article/pdf/20250410"
+    },
+    {
+      "kind": "model",
+      "label": "落管炉火焰表观温度插值",
+      "version": "0.1.0",
+      "model_id": "apparent_flame_temperature_interpolation",
+      "id": "model:apparent_flame_temperature_interpolation"
+    },
+    {
+      "kind": "furnace",
+      "label": "实验落管炉",
+      "id": "furnace:实验落管炉"
+    },
+    {
+      "kind": "quantity",
+      "label": "矿样编号",
+      "unit": null,
+      "key": "concentrate_id",
+      "id": "quantity:concentrate_id"
+    },
+    {
+      "kind": "quantity",
+      "label": "氧体积分数",
+      "unit": "1",
+      "key": "oxygen_volume_fraction",
+      "id": "quantity:oxygen_volume_fraction"
+    },
+    {
+      "kind": "quantity",
+      "label": "落管炉火焰表观温度",
+      "unit": "K",
+      "key": "apparent_flame_temperature_k",
+      "id": "quantity:apparent_flame_temperature_k"
+    },
+    {
+      "kind": "publication",
+      "label": "Arias 等（2018）",
+      "url": "https://www.mdpi.com/1424-8220/18/7/2009",
+      "id": "paper:https://www.mdpi.com/1424-8220/18/7/2009"
+    },
+    {
+      "kind": "model",
+      "label": "单颗粒轴向演化",
+      "version": "0.1.0",
+      "model_id": "axial_particle_evolution",
+      "id": "model:axial_particle_evolution"
+    },
+    {
+      "kind": "quantity",
+      "label": "颗粒直径",
+      "unit": "m",
+      "key": "particle_diameter_m",
+      "id": "quantity:particle_diameter_m"
+    },
+    {
+      "kind": "quantity",
+      "label": "塔底 FeS 转化率",
+      "unit": "1",
+      "key": "exit_fes_conversion",
+      "id": "quantity:exit_fes_conversion"
+    },
+    {
+      "kind": "quantity",
+      "label": "塔底颗粒温度",
+      "unit": "K",
+      "key": "exit_particle_temperature_k",
+      "id": "quantity:exit_particle_temperature_k"
+    },
+    {
+      "kind": "quantity",
+      "label": "颗粒停留时间",
+      "unit": "s",
+      "key": "residence_time_s",
+      "id": "quantity:residence_time_s"
+    },
+    {
+      "kind": "model",
+      "label": "FeS 氧化速率",
+      "version": "0.1.0",
+      "model_id": "fes_oxidation",
+      "id": "model:fes_oxidation"
+    },
+    {
+      "kind": "publication",
+      "label": "Sasaki、Mori 与 Hattori（2009）",
+      "url": "https://doi.org/10.2473/journalofmmij.125.31",
+      "id": "paper:https://doi.org/10.2473/journalofmmij.125.31"
+    },
+    {
+      "kind": "publication",
+      "label": "White 等（2015）",
+      "url": "https://www.cfd.com.au/cfd_conf15/PDFs/164HAY.pdf",
+      "id": "paper:https://www.cfd.com.au/cfd_conf15/PDFs/164HAY.pdf"
+    },
+    {
+      "kind": "quantity",
+      "label": "颗粒温度",
+      "unit": "K",
+      "key": "particle_temperature_k",
+      "id": "quantity:particle_temperature_k"
+    },
+    {
+      "kind": "quantity",
+      "label": "局部 FeS 转化率",
+      "unit": "1",
+      "key": "conversion",
+      "id": "quantity:conversion"
+    },
+    {
+      "kind": "quantity",
+      "label": "氧分压",
+      "unit": "Pa",
+      "key": "oxygen_partial_pressure_pa",
+      "id": "quantity:oxygen_partial_pressure_pa"
+    },
+    {
+      "kind": "quantity",
+      "label": "气相温度",
+      "unit": "K",
+      "key": "gas_temperature_k",
+      "id": "quantity:gas_temperature_k"
+    },
+    {
+      "kind": "quantity",
+      "label": "单颗粒 FeS 消耗速率",
+      "unit": "mol/s",
+      "key": "fes_consumption_mol_s",
+      "id": "quantity:fes_consumption_mol_s"
+    },
+    {
+      "kind": "quantity",
+      "label": "单颗粒耗氧速率",
+      "unit": "mol/s",
+      "key": "oxygen_consumption_mol_s",
+      "id": "quantity:oxygen_consumption_mol_s"
+    },
+    {
+      "kind": "quantity",
+      "label": "单颗粒 SO₂ 生成速率",
+      "unit": "mol/s",
+      "key": "so2_production_mol_s",
+      "id": "quantity:so2_production_mol_s"
+    },
+    {
+      "kind": "quantity",
+      "label": "单颗粒放热功率",
+      "unit": "W",
+      "key": "heat_release_w",
+      "id": "quantity:heat_release_w"
+    },
+    {
+      "kind": "quantity",
+      "label": "Fe、O、S 计量守恒残差",
+      "unit": null,
+      "key": "element_residuals",
+      "id": "quantity:element_residuals"
+    },
+    {
+      "kind": "publication",
+      "label": "李欣峰、肖田元（2003）",
+      "url": "https://www.cfd.com.au/cfd_conf03/papers/008Xin.pdf",
+      "id": "paper:https://www.cfd.com.au/cfd_conf03/papers/008Xin.pdf"
+    },
+    {
+      "kind": "publication",
+      "label": "Vaarno 等（2003）",
+      "url": "https://www.cfd.com.au/cfd_conf03/papers/093Jar.pdf",
+      "id": "paper:https://www.cfd.com.au/cfd_conf03/papers/093Jar.pdf"
+    },
+    {
+      "kind": "run",
+      "label": "c8c03f63db254e9c92cb1eda80637285",
+      "version": "0.1.0",
+      "inputs": {
+        "particle_temperature_k": 1500.0,
+        "particle_diameter_m": 8e-05,
+        "conversion": 0.25,
+        "oxygen_partial_pressure_pa": 25000.0,
+        "gas_temperature_k": 1500.0
+      },
+      "manifest": "outputs/demo/run-c8c03f63db254e9c92cb1eda80637285/run.json",
+      "id": "run:c8c03f63db254e9c92cb1eda80637285"
+    },
+    {
+      "kind": "run",
+      "label": "39117c40d3bb41c697db8170e77c8d1e",
+      "version": "0.1.0",
+      "inputs": {
+        "shaft_diameter_m": 7.0,
+        "shaft_height_m": 7.9,
+        "central_air_radius_m": 0.12,
+        "fluidized_feed_radius_m": 0.31,
+        "process_air_radius_m": 0.55,
+        "inlet_mesh_size_m": 0.07,
+        "wall_mesh_size_m": 0.55
+      },
+      "manifest": "outputs/demo/run-39117c40d3bb41c697db8170e77c8d1e/run.json",
+      "id": "run:39117c40d3bb41c697db8170e77c8d1e"
+    },
+    {
+      "kind": "run",
+      "label": "eecda4d8255746fab6cdc42ac9d35651",
+      "version": "0.1.0",
+      "inputs": {
+        "concentrate_id": "B",
+        "oxygen_volume_fraction": 0.6
+      },
+      "manifest": "outputs/demo/run-eecda4d8255746fab6cdc42ac9d35651/run.json",
+      "id": "run:eecda4d8255746fab6cdc42ac9d35651"
+    },
+    {
+      "kind": "run",
+      "label": "8a065cc2038f4605b8b0ae6e9e140a35",
+      "version": "0.1.0",
+      "inputs": {
+        "initial_temperature_k": 850.0,
+        "initial_downward_velocity_m_s": 6.2,
+        "initial_conversion": 0.0,
+        "initial_fes_mass_fraction": 0.5,
+        "density_kg_m3": 4200.0,
+        "heat_capacity_j_kg_k": 900.0,
+        "emissivity": 0.75,
+        "convection_w_m2_k": 1250.0,
+        "gas_density_kg_m3": 0.26,
+        "gas_viscosity_pa_s": 5e-05,
+        "total_pressure_pa": 101325.0,
+        "max_step_s": 0.02,
+        "max_time_s": 10.0,
+        "shaft_height_m": 7.9,
+        "particle_diameter_m": 7.999999999999999e-05
+      },
+      "manifest": "outputs/demo/run-8a065cc2038f4605b8b0ae6e9e140a35/run.json",
+      "id": "run:8a065cc2038f4605b8b0ae6e9e140a35"
+    },
+    {
+      "kind": "run",
+      "label": "a4fd3ef004bb48daa9a480110adce307",
+      "version": "0.1.0",
+      "inputs": {
+        "initial_temperature_k": 850.0,
+        "initial_downward_velocity_m_s": 6.2,
+        "initial_conversion": 0.0,
+        "initial_fes_mass_fraction": 0.5,
+        "density_kg_m3": 4200.0,
+        "heat_capacity_j_kg_k": 900.0,
+        "emissivity": 0.75,
+        "convection_w_m2_k": 1250.0,
+        "gas_density_kg_m3": 0.26,
+        "gas_viscosity_pa_s": 5e-05,
+        "total_pressure_pa": 101325.0,
+        "max_step_s": 0.02,
+        "max_time_s": 10.0,
+        "shaft_height_m": 7.9,
+        "particle_diameter_m": 5.9999999999999995e-05
+      },
+      "manifest": "outputs/demo/run-a4fd3ef004bb48daa9a480110adce307/run.json",
+      "id": "run:a4fd3ef004bb48daa9a480110adce307"
+    }
+  ],
+  "edges": [
+    {
+      "relation": "适用于",
+      "source": "model:flash_reaction_shaft_geometry",
+      "target": "furnace:铜精矿闪速炉"
+    },
+    {
+      "relation": "输出",
+      "source": "model:flash_reaction_shaft_geometry",
+      "target": "quantity:shaft_diameter_m"
+    },
+    {
+      "relation": "输出",
+      "source": "model:flash_reaction_shaft_geometry",
+      "target": "quantity:shaft_height_m"
+    },
+    {
+      "relation": "输出",
+      "source": "model:flash_reaction_shaft_geometry",
+      "target": "quantity:node_count"
+    },
+    {
+      "relation": "输出",
+      "source": "model:flash_reaction_shaft_geometry",
+      "target": "quantity:min_cell_quality"
+    },
+    {
+      "relation": "输出",
+      "source": "model:flash_reaction_shaft_geometry",
+      "target": "quantity:groups"
+    },
+    {
+      "relation": "文献依据",
+      "locator": "图2的入口布置和表2的塔体尺寸",
+      "source": "model:flash_reaction_shaft_geometry",
+      "target": "paper:https://enfijournals.enfi.com.cn/yssben/article/pdf/20250410"
+    },
+    {
+      "relation": "输入给",
+      "source": "quantity:shaft_diameter_m",
+      "target": "model:flash_reaction_shaft_geometry"
+    },
+    {
+      "relation": "输入给",
+      "source": "quantity:shaft_height_m",
+      "target": "model:flash_reaction_shaft_geometry"
+    },
+    {
+      "relation": "输入给",
+      "source": "quantity:shaft_height_m",
+      "target": "model:axial_particle_evolution"
+    },
+    {
+      "relation": "适用于",
+      "source": "model:apparent_flame_temperature_interpolation",
+      "target": "furnace:实验落管炉"
+    },
+    {
+      "relation": "输出",
+      "source": "model:apparent_flame_temperature_interpolation",
+      "target": "quantity:apparent_flame_temperature_k"
+    },
+    {
+      "relation": "文献依据",
+      "locator": "表4的 12 组双色测温数据（CC BY 4.0）",
+      "source": "model:apparent_flame_temperature_interpolation",
+      "target": "paper:https://www.mdpi.com/1424-8220/18/7/2009"
+    },
+    {
+      "relation": "输入给",
+      "source": "quantity:concentrate_id",
+      "target": "model:apparent_flame_temperature_interpolation"
+    },
+    {
+      "relation": "输入给",
+      "source": "quantity:oxygen_volume_fraction",
+      "target": "model:apparent_flame_temperature_interpolation"
+    },
+    {
+      "relation": "适用于",
+      "source": "model:axial_particle_evolution",
+      "target": "furnace:铜精矿闪速炉"
+    },
+    {
+      "relation": "输出",
+      "source": "model:axial_particle_evolution",
+      "target": "quantity:exit_fes_conversion"
+    },
+    {
+      "relation": "输出",
+      "source": "model:axial_particle_evolution",
+      "target": "quantity:exit_particle_temperature_k"
+    },
+    {
+      "relation": "输出",
+      "source": "model:axial_particle_evolution",
+      "target": "quantity:residence_time_s"
+    },
+    {
+      "relation": "依赖",
+      "source": "model:axial_particle_evolution",
+      "target": "model:fes_oxidation"
+    },
+    {
+      "relation": "文献依据",
+      "locator": "第4.1、5节及图7、10、11的颗粒跟踪与测温",
+      "source": "model:axial_particle_evolution",
+      "target": "paper:https://doi.org/10.2473/journalofmmij.125.31"
+    },
+    {
+      "relation": "文献依据",
+      "locator": "闪速炉颗粒反应及气固相间热量、质量和动量交换",
+      "source": "model:axial_particle_evolution",
+      "target": "paper:https://www.cfd.com.au/cfd_conf15/PDFs/164HAY.pdf"
+    },
+    {
+      "relation": "输入给",
+      "source": "quantity:particle_diameter_m",
+      "target": "model:axial_particle_evolution"
+    },
+    {
+      "relation": "输入给",
+      "source": "quantity:particle_diameter_m",
+      "target": "model:fes_oxidation"
+    },
+    {
+      "relation": "适用于",
+      "source": "model:fes_oxidation",
+      "target": "furnace:铜精矿闪速炉"
+    },
+    {
+      "relation": "输出",
+      "source": "model:fes_oxidation",
+      "target": "quantity:fes_consumption_mol_s"
+    },
+    {
+      "relation": "输出",
+      "source": "model:fes_oxidation",
+      "target": "quantity:oxygen_consumption_mol_s"
+    },
+    {
+      "relation": "输出",
+      "source": "model:fes_oxidation",
+      "target": "quantity:so2_production_mol_s"
+    },
+    {
+      "relation": "输出",
+      "source": "model:fes_oxidation",
+      "target": "quantity:heat_release_w"
+    },
+    {
+      "relation": "输出",
+      "source": "model:fes_oxidation",
+      "target": "quantity:element_residuals"
+    },
+    {
+      "relation": "文献依据",
+      "locator": "式（7）的 FeS 氧化支路",
+      "source": "model:fes_oxidation",
+      "target": "paper:https://www.cfd.com.au/cfd_conf03/papers/008Xin.pdf"
+    },
+    {
+      "relation": "文献依据",
+      "locator": "颗粒燃烧子模型的反应和传质处理",
+      "source": "model:fes_oxidation",
+      "target": "paper:https://www.cfd.com.au/cfd_conf03/papers/093Jar.pdf"
+    },
+    {
+      "relation": "输入给",
+      "source": "quantity:particle_temperature_k",
+      "target": "model:fes_oxidation"
+    },
+    {
+      "relation": "输入给",
+      "source": "quantity:conversion",
+      "target": "model:fes_oxidation"
+    },
+    {
+      "relation": "输入给",
+      "source": "quantity:oxygen_partial_pressure_pa",
+      "target": "model:fes_oxidation"
+    },
+    {
+      "relation": "输入给",
+      "source": "quantity:gas_temperature_k",
+      "target": "model:fes_oxidation"
+    },
+    {
+      "relation": "调用模型",
+      "source": "run:c8c03f63db254e9c92cb1eda80637285",
+      "target": "model:fes_oxidation"
+    },
+    {
+      "relation": "调用模型",
+      "source": "run:39117c40d3bb41c697db8170e77c8d1e",
+      "target": "model:flash_reaction_shaft_geometry"
+    },
+    {
+      "relation": "调用模型",
+      "source": "run:eecda4d8255746fab6cdc42ac9d35651",
+      "target": "model:apparent_flame_temperature_interpolation"
+    },
+    {
+      "relation": "调用模型",
+      "source": "run:8a065cc2038f4605b8b0ae6e9e140a35",
+      "target": "model:axial_particle_evolution"
+    },
+    {
+      "relation": "调用模型",
+      "source": "run:a4fd3ef004bb48daa9a480110adce307",
+      "target": "model:axial_particle_evolution"
+    }
+  ]
+}

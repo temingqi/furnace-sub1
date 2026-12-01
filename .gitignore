@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+/outputs/.run-*/
+/outputs/demo/
+.ipynb_checkpoints/

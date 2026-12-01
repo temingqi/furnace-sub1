@@ -1,0 +1,150 @@
+{
+  "mechanism": {
+    "status": "passed",
+    "input_provenance": "demonstration",
+    "inputs": {
+      "particle_temperature_k": 1500.0,
+      "particle_diameter_m": 8e-05,
+      "conversion": 0.25,
+      "oxygen_partial_pressure_pa": 25000.0,
+      "gas_temperature_k": 1500.0
+    },
+    "rates": {
+      "fes_consumption_mol_s": 2.769800378273212e-09,
+      "oxygen_consumption_mol_s": 4.154700567409818e-09,
+      "so2_production_mol_s": 2.769800378273212e-09,
+      "heat_release_w": 0.0012940784347330273
+    },
+    "reaction_enthalpy_at_298_15_k_j_mol": -467210.0,
+    "element_balance_mol_atoms_per_mol_reaction": {
+      "Fe": 0.0,
+      "O": 0.0,
+      "S": 0.0
+    },
+    "oxygen_consumption_to_so2_production_molar_ratio": 1.5,
+    "zero_oxygen_and_depleted_fes_limits": "passed"
+  },
+  "data_model": {
+    "status": "passed",
+    "source": "Arias et al. (2018), Table 4, DOI 10.3390/s18072009",
+    "reference_points_checked": 12,
+    "maximum_absolute_error_at_table_points_k": 0.0,
+    "example_B_at_0_60_k": 2090.0,
+    "interpolation_B_at_0_525_k": 1925.5,
+    "out_of_domain_inputs": "rejected"
+  },
+  "runtime": {
+    "python": "3.11.18",
+    "gmsh": "4.15.2",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "pyyaml": "6.0.3",
+    "matplotlib": "3.11.2"
+  },
+  "evolution": {
+    "status": "passed",
+    "input_provenance": "Geometry height from Guo et al. (2025). Particle parameters and gas profile are demonstrative.",
+    "particle_parameters": {
+      "diameter_m": 8e-05,
+      "density_kg_m3": 4200.0,
+      "heat_capacity_j_kg_k": 900.0,
+      "initial_fes_mass_fraction": 0.5,
+      "initial_downward_velocity_m_s": 6.2,
+      "initial_temperature_k": 850.0,
+      "initial_conversion": 0.0,
+      "emissivity": 0.75,
+      "convection_w_m2_k": 1250.0,
+      "gas_density_kg_m3": 0.26,
+      "gas_viscosity_pa_s": 5e-05,
+      "total_pressure_pa": 101325.0
+    },
+    "exit_temperature_k": 1382.3210728773759,
+    "exit_fes_conversion": 0.5001057139491859,
+    "residence_time_s": 1.3927622736925864,
+    "maximum_sampled_particle_temperature_k": 1575.5359165740956,
+    "step_refinement": {
+      "coarse_max_step_s": 0.04,
+      "refined_max_step_s": 0.02,
+      "exit_temperature_relative_change_percent": 0.0003705527083145441,
+      "residence_time_relative_change_percent": 3.4132701976094485e-07,
+      "limit_percent": 1.0
+    },
+    "convection_only_analytical_max_abs_error_k": 4.7751570946275024e-05,
+    "fes_depletion_before_shaft_bottom": "passed",
+    "experimental_temperature_reference": {
+      "source": "Sasaki et al. (2009), Sections 5.1–5.2 and Figures 10–11, DOI 10.2473/journalofmmij.125.31",
+      "observable": "Molten concentrate particle temperature measured with a consumable PR thermocouple",
+      "measurement_depths_from_roof_m": [
+        2.6,
+        3.7,
+        5.1
+      ],
+      "published_temperature_range_across_nine_points_k": [
+        1400,
+        1560
+      ],
+      "demonstration_temperature_at_same_depths_k": [
+        1553.7742410006847,
+        1571.2013385163614,
+        1537.6139256845938
+      ],
+      "comparison_scope": "Cross-study temperature scale only. Matched furnace, flow and feed conditions are required for experimental validation."
+    }
+  },
+  "proposal": {
+    "characters_including_title_and_punctuation": 275,
+    "status": "passed"
+  },
+  "geometry": {
+    "status": "passed",
+    "parameters": {
+      "shaft_diameter_m": 7.0,
+      "shaft_height_m": 7.9,
+      "central_air_radius_m": 0.12,
+      "fluidized_feed_radius_m": 0.31,
+      "process_air_radius_m": 0.55,
+      "inlet_mesh_size_m": 0.07,
+      "wall_mesh_size_m": 0.55
+    },
+    "mesh": {
+      "shaft_diameter_m": 7.0,
+      "shaft_height_m": 7.9,
+      "node_count": 3459,
+      "min_cell_quality": 0.2953847038742109,
+      "groups": {
+        "inlet_central_air": {
+          "dimension": 2,
+          "physical_tag": 11,
+          "element_count": 36
+        },
+        "inlet_process_air": {
+          "dimension": 2,
+          "physical_tag": 12,
+          "element_count": 346
+        },
+        "inlet_fluidizing_air_particles": {
+          "dimension": 2,
+          "physical_tag": 13,
+          "element_count": 160
+        },
+        "shaft_wall": {
+          "dimension": 2,
+          "physical_tag": 21,
+          "element_count": 2656
+        },
+        "outlet_shaft_bottom": {
+          "dimension": 2,
+          "physical_tag": 31,
+          "element_count": 318
+        },
+        "gas_domain": {
+          "dimension": 3,
+          "physical_tag": 100,
+          "element_count": 15732
+        }
+      }
+    },
+    "dimension_source": "Guo et al. (2025), Table 2",
+    "inlet_radii_and_mesh_sizes_provenance": "demonstration"
+  }
+}

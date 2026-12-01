@@ -1,0 +1,31 @@
+{
+  "run_id": "c8c03f63db254e9c92cb1eda80637285",
+  "model_id": "fes_oxidation",
+  "version": "0.1.0",
+  "inputs": {
+    "particle_temperature_k": 1500.0,
+    "particle_diameter_m": 8e-05,
+    "conversion": 0.25,
+    "oxygen_partial_pressure_pa": 25000.0,
+    "gas_temperature_k": 1500.0
+  },
+  "results": {
+    "fes_consumption_mol_s": 2.769800378273212e-09,
+    "oxygen_consumption_mol_s": 4.154700567409818e-09,
+    "so2_production_mol_s": 2.769800378273212e-09,
+    "heat_release_w": 0.0012940784347330273,
+    "element_residuals": {
+      "Fe": 0.0,
+      "O": 0.0,
+      "S": 0.0
+    }
+  },
+  "artifacts": {},
+  "required_models": {},
+  "model_assets": {
+    "fes_oxidation": {
+      "configuration": "assets/fes_oxidation.yaml",
+      "code": "src/furnace_sub1/mechanism.py"
+    }
+  }
+}

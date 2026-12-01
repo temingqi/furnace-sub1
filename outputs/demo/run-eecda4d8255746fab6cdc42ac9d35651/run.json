@@ -1,0 +1,20 @@
+{
+  "run_id": "eecda4d8255746fab6cdc42ac9d35651",
+  "model_id": "apparent_flame_temperature_interpolation",
+  "version": "0.1.0",
+  "inputs": {
+    "concentrate_id": "B",
+    "oxygen_volume_fraction": 0.6
+  },
+  "results": {
+    "apparent_flame_temperature_k": 2090.0
+  },
+  "artifacts": {},
+  "required_models": {},
+  "model_assets": {
+    "apparent_flame_temperature_interpolation": {
+      "observations": "assets/arias_2018_table4.csv",
+      "code": "src/furnace_sub1/temperature_data.py"
+    }
+  }
+}

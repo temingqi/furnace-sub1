@@ -1,0 +1,35 @@
+reaction: FeS(s) + 1.5 O2(g) -> FeO(s) + SO2(g)
+species:
+  FeS:
+    phase: solid
+    atoms: {Fe: 1, S: 1}
+    coefficient: -1.0
+    formation_enthalpy_j_mol: -101670.0
+  O2:
+    phase: gas
+    atoms: {O: 2}
+    coefficient: -1.5
+    formation_enthalpy_j_mol: 0.0
+  FeO:
+    phase: solid
+    atoms: {Fe: 1, O: 1}
+    coefficient: 1.0
+    formation_enthalpy_j_mol: -272040.0
+  SO2:
+    phase: gas
+    atoms: {S: 1, O: 2}
+    coefficient: 1.0
+    formation_enthalpy_j_mol: -296840.0
+rate_parameters:
+  pre_exponential_m_s: 16.0
+  activation_energy_j_mol: 60000.0
+  oxygen_diffusivity_m2_s: 0.0001
+  sherwood_number: 2.0
+provenance:
+  reaction: Li and Xiao (2003), Eq. (7), https://www.cfd.com.au/cfd_conf03/papers/008Xin.pdf
+  FeS_formation_enthalpy: https://webbook.nist.gov/cgi/cbook.cgi?ID=C1317960&Mask=2
+  FeO_formation_enthalpy: https://webbook.nist.gov/cgi/cbook.cgi?ID=C1345251&Mask=2
+  SO2_formation_enthalpy: https://webbook.nist.gov/cgi/cbook.cgi?ID=C7446095&Mask=1
+  O2_formation_enthalpy: Standard-state elemental reference
+  enthalpy_reference_temperature_k: 298.15
+  rate_parameters: Demonstration assumptions

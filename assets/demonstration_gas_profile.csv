@@ -1,0 +1,6 @@
+height_fraction,gas_downward_velocity_m_s,gas_temperature_k,oxygen_volume_fraction,radiation_temperature_k
+0.00,4.6,1350,0.08,1410
+0.25,5.0,1470,0.16,1500
+0.50,5.4,1550,0.22,1530
+0.75,5.8,1500,0.29,1490
+1.00,6.2,1270,0.35,1360

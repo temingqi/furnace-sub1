@@ -1,0 +1,63 @@
+{
+  "run_id": "39117c40d3bb41c697db8170e77c8d1e",
+  "model_id": "flash_reaction_shaft_geometry",
+  "version": "0.1.0",
+  "inputs": {
+    "shaft_diameter_m": 7.0,
+    "shaft_height_m": 7.9,
+    "central_air_radius_m": 0.12,
+    "fluidized_feed_radius_m": 0.31,
+    "process_air_radius_m": 0.55,
+    "inlet_mesh_size_m": 0.07,
+    "wall_mesh_size_m": 0.55
+  },
+  "results": {
+    "shaft_diameter_m": 7.0,
+    "shaft_height_m": 7.9,
+    "node_count": 3459,
+    "min_cell_quality": 0.2953847038742109,
+    "groups": {
+      "inlet_central_air": {
+        "dimension": 2,
+        "physical_tag": 11,
+        "element_count": 36
+      },
+      "inlet_process_air": {
+        "dimension": 2,
+        "physical_tag": 12,
+        "element_count": 346
+      },
+      "inlet_fluidizing_air_particles": {
+        "dimension": 2,
+        "physical_tag": 13,
+        "element_count": 160
+      },
+      "shaft_wall": {
+        "dimension": 2,
+        "physical_tag": 21,
+        "element_count": 2656
+      },
+      "outlet_shaft_bottom": {
+        "dimension": 2,
+        "physical_tag": 31,
+        "element_count": 318
+      },
+      "gas_domain": {
+        "dimension": 3,
+        "physical_tag": 100,
+        "element_count": 15732
+      }
+    }
+  },
+  "artifacts": {
+    "geometry_geo": "reaction_shaft.geo",
+    "mesh_msh": "reaction_shaft.msh"
+  },
+  "required_models": {},
+  "model_assets": {
+    "flash_reaction_shaft_geometry": {
+      "code": "src/furnace_sub1/geometry.py",
+      "geometry_source": "assets/shaft_geometry.geo.inc"
+    }
+  }
+}
